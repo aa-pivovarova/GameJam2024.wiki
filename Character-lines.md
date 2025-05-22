@@ -13,3 +13,9 @@ Added pop culture references to the list of main character's phrases, such as Ri
 Added a few funny phrases, a snippet from a popular song, internet memes, and great quotes from the "[Цитатник геймдева (придумайте название получше пж)](https://t.me/+RbHoavEY0Og0ODJi)" telegram-channel
 
 -Roman Litvinchuk and Daniil Grishin, 22.05.2025
+
+# Added more villianous lines
+Added lines that make the AI sound even more mocking, self-assured, threatening and villianous. We tried to make the lines match the character's personality to keep the original vibe of the game. The AI's speech is just more diverse now.
+
+-Anastasia Mikhaylova and Taisia Samsonova, 22.05.2025 
+
