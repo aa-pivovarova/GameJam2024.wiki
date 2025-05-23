@@ -23,3 +23,8 @@ Added lines that make the AI sound even more mocking, self-assured, threatening 
 We added new phrases from different memes, interpreting them as a game for the entertainment and education of young people.AI speech has also been developed to modern realities.
 
 -Makarov Alexander and Makashov Gleb 23.05.2025
+
+# Added even more phrases
+We analyzed the existing robot lines in the game and concluded that they lacked variety. To enhance the player's gaming experience, we added several hilarious new lines that will definitely bring more fun and engagement to the gameplay.
+
+-Ginailo Yosef and Michail Trepov 23.05.2025
