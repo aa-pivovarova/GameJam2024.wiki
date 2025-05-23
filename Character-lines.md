@@ -28,3 +28,8 @@ We added new phrases from different memes, interpreting them as a game for the e
 We analyzed the existing robot lines in the game and concluded that they lacked variety. To enhance the player's gaming experience, we added several hilarious new lines that will definitely bring more fun and engagement to the gameplay.
 
 -Ginailo Yosef and Michail Trepov 23.05.2025
+
+# Important phrases added
+We reviewed the existing phrases and came to the conclusion that more phrases needed to be added. New phrases were selected based on context and a deep understanding of the seriousness of the project.
+
+-Loskutov Artem and Karpach Maksim 24.05.2025
