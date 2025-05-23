@@ -19,3 +19,7 @@ Added lines that make the AI sound even more mocking, self-assured, threatening 
 
 -Anastasia Mikhaylova and Taisia Samsonova, 22.05.2025 
 
+#Add new phrases
+We added new phrases from different memes, interpreting them as a game for the entertainment and education of young people.AI speech has also been developed to modern realities.
+
+-Makarov Alexander and Makashov Gleb 23.05.2025
