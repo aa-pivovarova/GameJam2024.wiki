@@ -33,3 +33,8 @@ We analyzed the existing robot lines in the game and concluded that they lacked 
 We reviewed the existing phrases and came to the conclusion that more phrases needed to be added. New phrases were selected based on context and a deep understanding of the seriousness of the project.
 
 -Loskutov Artem and Karpach Maksim 24.05.2025
+
+# Terminator and WALL-E quotes
+Since the dialogues are presented by a robotic character we deemed it funny to insert some quotes from franchizes and movies about robots, specifically from Terminator and WALL-E
+
+-Alexei Pakhomov and Tay Koroleva 24.05.2025
