@@ -38,3 +38,8 @@ We reviewed the existing phrases and came to the conclusion that more phrases ne
 Since the dialogues are presented by a robotic character we deemed it funny to insert some quotes from franchizes and movies about robots, specifically from Terminator and WALL-E
 
 -Alexei Pakhomov and Tay Koroleva 24.05.2025
+
+We've added 20 new funny phrases to our robot - 10 from each team member! We hope that this will make our project more interesting :)
+
+- Evdokimova Varvara and Shumilina Polina - 28.05
+P.S. stream 1.1
