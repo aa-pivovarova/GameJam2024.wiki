@@ -39,6 +39,8 @@ Since the dialogues are presented by a robotic character we deemed it funny to i
 
 -Alexei Pakhomov and Tay Koroleva 24.05.2025
 
+# Some phrases added
+
 We've added 20 new funny phrases to our robot - 10 from each team member! We hope that this will make our project more interesting :)
 
 - Evdokimova Varvara and Shumilina Polina - 28.05
