@@ -45,3 +45,7 @@ We've added 20 new funny phrases to our robot - 10 from each team member! We hop
 
 - Evdokimova Varvara and Shumilina Polina - 28.05
 P.S. stream 1.1
+
+
+#Добавили новые реплики
+Вилесова Валерия и Серебрянский Константин 08.06.2025
