@@ -29,6 +29,6 @@ Darling, my two-legged leather bags have come up with new quotes to enhance the 
 
 So... Get ready to rock!
 
-15.06.2025
-Grigoreva Juliana
+15.06.2025 
+Grigoreva Juliana, 
 Kamalova Julia
