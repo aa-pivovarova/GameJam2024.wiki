@@ -18,6 +18,6 @@ TechLead - Mishkin Vsevolod Igorevich
 ## Changes:
 * Edit human sprite  
 Authors:  
-TeamLead - Logachev Vladislav Alekseevich
+TeamLead - Logachev Vladislav Alekseevich   
 TechLead - Logachev Vladislav Alekseevich
 20/08/2026
